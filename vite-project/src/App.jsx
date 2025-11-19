@@ -4,7 +4,7 @@ import './App.css';
 function App() {
   const [student, setStudent] = useState(null);
 
-  const API_URL = `http://localhost:8080/student/${2}`; // Fetch student with ID 2
+  const API_URL = `http://72.61.224.106:8080/student/${2}`; // Fetch student with ID 2
 
   useEffect(() => {
     fetch(API_URL)
@@ -15,6 +15,8 @@ function App() {
       .then(data => setStudent(data))
       .catch(err => console.error(err));
   }, []);
+
+  console.log(student);
 
   return (
     <div className="App">

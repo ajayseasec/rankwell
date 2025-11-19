@@ -17,7 +17,7 @@ import com.example.rankwell.service.StudentService;
 
 @RestController
 @RequestMapping("/student")
-@CrossOrigin(origins = "http://localhost:5173") // allow Vite frontend
+@CrossOrigin(origins = "http://72.61.224.106:5173") // allow Vite frontend
 public class StudentController {
 
 	
